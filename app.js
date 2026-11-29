@@ -14,13 +14,13 @@ const firebaseConfig = {
 };
 
 const EJERCICIOS = [
- {
-    pregunta: String.raw`\text{La temperatura en } ^\circ\text{C sobre una placa está dada por } T(x,y) = 3x^2 + 2xy - y^2. \text{ Un sensor en } P(1,2) \text{ se mueve en dirección de } \vec{v} = \langle 3,4 \rangle. \text{ ¿Cuál es la tasa de cambio de la temperatura en esa dirección?}`,
+  {
+    pregunta: String.raw`\text{La temperatura en } {^\circ}\text{C sobre una placa está dada por } T(x,y) = 3x^2 + 2xy - y^2. \text{ Un sensor en } P(1,2) \text{ se mueve en dirección de } \vec{v} = \langle 3,4 \rangle. \text{ ¿Cuál es la tasa de cambio de la temperatura en esa dirección?}`,
     opciones: {
-      A: String.raw`30\,^\circ\text{C/u}`,
-      B: String.raw`\frac{22}{5}\,^\circ\text{C/u}`,
-      C: String.raw`\frac{34}{5}\,^\circ\text{C/u}`,
-      D: String.raw`34\,^\circ\text{C/u}`
+      A: String.raw`30\,{^\circ}\text{C/u}`,
+      B: String.raw`\frac{22}{5}\,{^\circ}\text{C/u}`,
+      C: String.raw`\frac{34}{5}\,{^\circ}\text{C/u}`,
+      D: String.raw`34\,{^\circ}\text{C/u}`
     },
     correcta: "B"
   },
